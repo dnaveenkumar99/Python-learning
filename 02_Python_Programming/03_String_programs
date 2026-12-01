@@ -1,0 +1,20 @@
+#Program to read the string and conert the string to list and convert the list back to string
+def convert(s):
+    l=list(s)
+    out=""
+    for i in l:
+        out=out+i
+    print(out)
+s=input("Enter a string:")
+convert(s)
+
+#Program to count the occurance of given character in a given string
+# def occurance(s,ch):
+#     count=0
+#     for i in s:
+#         if i==ch:
+#             count+=1
+#     return count
+# s=input("Enter a strung:")
+# ch=input("Enter a charcater:")
+# print(occurance(s,ch))

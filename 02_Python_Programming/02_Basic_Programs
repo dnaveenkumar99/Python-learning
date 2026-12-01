@@ -60,3 +60,12 @@ while True:
     n=int(input("Enter a number:"))
     print(perfect(n))
     time.sleep(1)
+
+#Program for converting decimal to binary
+n=int(input("Enter a number:"))
+binary=""
+while n>0:
+    rem=n%2
+    binary=str(rem)+binary
+    n=n//2
+print(binary)

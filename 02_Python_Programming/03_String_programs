@@ -56,3 +56,50 @@ def palin(s):
 s=input("Enter a string:")
 print(palin(s))
 
+#Program to convert uppercase to lower case without using upper() and lower() and swapcase
+def conversion(s):
+    res=""
+    for i in s:
+        if i.isupper():
+            res=res+chr(ord(i)+32)
+        elif i.islower():
+            res=res+chr(ord(i)-32)
+        else:
+            res=res+i
+    return res
+s=input("Enter a string")
+print(conversion(s))
+
+# program to count capital letters, small letters, digits, spaces, words and special simbols
+def ch_count(s):
+    u,l,d,sp,sy=0,0,0,0,0
+    for i in s:
+        if i.isupper():
+            u=u+1
+        elif i.islower():
+            l=l+1
+        elif i.isdigit():
+            d=d+1
+        elif i==" ":
+            sp=sp+1
+        else:
+            sy=sy+1
+    word=sp+1
+    return u,l,d,sp,sy,word
+s=input("Enter a string")
+print(ch_count(s))
+
+#Program to store every world into a list
+def store_word(s):
+    out=[]
+    word=""
+    for i in s:
+        if i !=" ":
+            word=word+i
+        else:
+            out.append(word)
+            word=""
+    out.append(word)
+    return out
+s=input("Enter a string:")
+print(store_word(s))
